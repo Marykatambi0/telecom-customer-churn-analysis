@@ -1,0 +1,470 @@
+-- TELCO CUSTOMER CHURCH PROJECT 
+CREATE DATABASE telco_churn;
+USE telco_churn;
+
+
+-- CREATE THE TABLE FOR THE TELCO PROJECT 
+USE telco_churn; 
+-- SHOW TABLES;
+-- DESCRIBE telco_churn; 
+DROP TABLE telco_churn_raw;
+
+CREATE TABLE telco_churn_raw (
+Customer_ID VARCHAR(20),
+Gender VARCHAR(10),
+Senior_Citizen INT,
+Partner VARCHAR(5),
+Dependents VARCHAR(5),
+Tenure INT,
+Phone_Service VARCHAR(5),
+MultipeLines VARCHAR(25),
+Internet_Service VARCHAR(20),
+Online_Security VARCHAR(25),
+Online_Backup VARCHAR(25),
+Device_Protection VARCHAR(25),
+Tech_Support VARCHAR(25),
+Streaming_TV VARCHAR(25),
+Streaming_Movies VARCHAR(25),
+Contract VARCHAR(30),
+Paper_less_Billing VARCHAR(5),
+Payment_Method VARCHAR(50),
+Monthly_Charges DECIMAL(10,2),
+Total_Charges VARCHAR(20),
+Churn VARCHAR(10)
+);
+DESCRIBE telco_churn_raw;
+
+-- To show the dataset 
+SELECT *
+FROM telco_churn_raw;
+
+-- To know the total dataset
+SELECT count(*)
+FROM telco_churn_raw;
+
+-- To select few number of dataset 
+SELECT *
+FROM telco_churn_raw
+LIMIT 10;
+
+-- Checking duplicated customers 
+SELECT customer_ID,
+COUNT(*) AS Duplicate_Count
+FROM telco_churn_raw
+GROUP BY Customer_ID
+HAVING COUNT(*) >1;
+
+-- CHECHING FOR MISSING VALUE (NULLS)
+SELECT *
+FROM telco_churn_raw
+WHERE Customer_ID IS NULL 
+OR Gender IS NULL
+OR Senior_Citizen IS NULL
+OR Partner IS NULL
+OR Dependents IS NULL
+OR Tenure IS NULL
+OR Phone_Service IS NULL
+OR MultipeLines IS NULL
+OR Internet_Service IS NULL
+OR Online_Security IS NULL
+OR Online_Backup is NULL
+OR Device_Protection IS NULL
+OR Tech_Support IS NULL
+OR Streaming_TV IS NULL
+OR Streaming_Movies IS NULL;
+
+SELECT *
+FROM telco_churn_raw
+WHERE Contract IS NULL
+OR Paper_less_Billing IS NULL
+OR Payment_Method IS NULL
+OR Payment_Method IS NULL
+OR Monthly_Charges IS NULL
+OR Total_Charges IS NULL
+OR Churn IS NULL;
+
+-- CHECKING FOR UNIQUE VALUE 
+SELECT DISTINCT Gender 
+FROM telco_churn_raw;
+
+-- To see null in particular column
+SELECT *
+FROM telco_churn_raw
+WHERE TRIM (Total_Charges) = '';
+-- Count blanks in particular columns 
+SELECT 
+Tenure,
+Total_Charges,
+Customer_ID
+FROM telco_churn_raw
+WHERE Tenure =0;
+
+-- Double check for blank
+SELECT *
+FROM telco_churn_raw
+WHERE Total_Charges IS NULL;
+
+SELECT *
+FROM telco_churn_raw
+where Total_Charges = '';
+
+SELECT *
+FROM telco_churn_raw
+WHERE Total_Charges ='';
+
+-- Inestigating missing values in the Total Charges column
+SELECT
+customer_ID
+Tenture,
+LENGTH (Total_Charges) AS Charge_Length
+FROM telco_churn_raw
+WHERE Tenure =0;
+
+-- To describe dataset
+DESCRIBE telco_churn_raw;
+
+-- To select particular column in the dataset-- 
+SELECT Total_Charges 
+FROM telco_churn_raw
+LIMIT 10;
+
+-- Create a clean table 
+CREATE TABLE Telco_Churn_Clean
+LIKE telco_churn_raw;
+
+-- To insert data set
+INSERT INTO telco_churn_clean
+SELECT *
+FROM telco_churn_raw;
+
+-- Checking the clean data
+SELECT 
+Customer_ID,
+Tenure,
+Total_Charges 
+FROM telco_churn_clean
+WHERE Tenure=0;
+
+-- Checking for blank values in selected columns 
+SELECT 
+Customer_ID,
+LENGTH(Total_Charges) 
+FROM telco_churn_clean
+WHERE Tenure =0;
+
+-- To remove spacing in the selected column 
+SELECT 
+Customer_ID,
+LENGTH(TRIM(Total_Charges))
+FROM telco_churn_clean
+WHERE Tenure =0;
+
+-- To replace empth spaces with null
+UPDATE telco_churn_clean
+SET Total_Charges =NULL
+WHERE Tenure =0
+AND TRIM(Total_Charges) = ''
+LIMIT 11;
+
+-- To convert table to decimal to a numeric data
+ALTER TABLE telco_churn_clean
+MODIFY Total_Charges DECIMAL (10,2);
+
+-- CHECK IF Total chagres is now number data
+DESCRIBE telco_churn_clean;
+
+-- To verify the 11 missing values 
+SELECT*
+FROM Telco_churn_clean
+WHERE Total_Charges IS NULL;
+
+-- To check value in selected column
+SELECT DISTINCT 
+Senior_Citizen
+FROM telco_churn_clean;
+DESCRIBE telco_churn_clean;
+
+-- CHECKING DATA TYPE IN SENIOR CITIZEN COLUMN
+ALTER TABLE telco_churn_clean
+MODIFY Senior_Citizen VARCHAR(3);
+
+-- CHANGING NUMBER TO LETTER IN SENIOR CITIZEN COLUMN
+UPDATE telco_churn_clean
+SET Senior_Citizen =
+CASE 
+WHEN Senior_Citizen = 0 THEN 'No'
+WHEN Senior_Citizen = 1 THEN 'Yes'
+END
+WHERE Senior_Citizen IN(0,1)
+LIMIT 7043;
+
+-- to SEE THE CHECK THAT ON SENIOR CITIZEN
+SELECT DISTINCT Senior_Citizen
+FROM telco_churn_clean;
+
+DESCRIBE telco_churn_clean;
+
+-- CREATING A NEW COLUMN 
+ALTER TABLE telco_churn_clean
+ADD Tenure_Group VARCHAR(15);
+
+-- CHANGING ATTRIBUTES IN ROWS 
+UPDATE telco_churn_clean
+SET Tenure_Group = 
+CASE
+WHEN Tenure <= 12 THEN 'Short'
+WHEN Tenure <= 24 THEN 'Intermidate'
+ELSE 'Long'
+END 
+WHERE Customer_ID IS NULL
+LIMIT 7043;
+
+-- checking change result in the tenure group
+SELECT DISTINCT Tenure_Group
+FROM telco_churn_clean;
+
+-- Making change in exising column called tenure group
+UPDATE telco_churn_clean
+SET Tenure_Group = 
+CASE
+WHEN Tenure <= 12 THEN 'Short'
+WHEN Tenure <= 24 THEN 'Intermidate'
+ELSE 'Long'
+END 
+WHERE Tenure_Group IS NULL
+LIMIT 7043;
+
+-- checking change result in the tenure group
+SELECT DISTINCT Tenure_Group
+FROM telco_churn_clean;
+
+-- RENAME DATA IN THE CONTRACT CATEGORIES 
+UPDATE telco_churn_clean
+SET Contract =
+CASE 
+WHEN contract = 'Month-to-month' THEN 'Monthly'
+when Contract = 'One year' THEN 'Annally'
+WHEN contract = 'Two year' THEN 'Biennially'
+END 
+WHERE contract IN ('Month-to-month', 'One year', 'Two year')
+LIMIT 7043;
+
+-- checking result based on changes on contract  
+SELECT DISTINCT 
+Contract 
+FROM telco_churn_clean;
+
+-- CONFIRMING IF TH CHANGE IS ON THE 7043 DATASET
+SELECT * 
+FROM telco_churn_clean
+LIMIT 5;
+
+SELECT COUNT(1) AS total_customers 
+FROM telco_churn_clean;
+
+-- CHECKING FOR DUPLICATE IN THE CLEAN DATASET 
+SELECT customer_ID, COUNT(*) AS Duplicate_count 
+FROM telco_churn_clean
+Group BY Customer_ID
+HAVING COUNT(*) >1;
+
+-- TO KNOW HOW MANY CUSTOMERS LEFT THE COMPANY
+SELECT churn, COUNT(*) AS Customer_Count
+FROM telco_churn_clean
+GROUP BY Churn;
+
+-- Calcuate overall church rate 
+SELECT
+COUNT(*) AS Total_customers,
+SUM(CASE WHEN  Churn ='Yes'THEN 1 ELSE 0 END) AS Customers_Retained,
+SUM(CASE WHEN  Churn ='No'THEN 1 ELSE 0 END) AS Customers_Churned,
+ROUND(
+SUM(case when Churn = 'Yes'THEN 1 ELSE 0 END)*100.0/COUNT(*),
+2
+) AS Churn_Rate
+FROM telco_churn_clean;
+
+-- TO KNOW IF MALE OR FEMALE CUSTOMERS ARE LEAVING MORE
+SELECT 
+Gender,
+Churn,
+COUNT(*) AS Customer_Count
+FROM telco_churn_clean
+GROUP BY Gender, Churn
+ORDER BY Gender;
+
+-- CHECKING CHURN BY SENIOR CITIZEN
+SELECT 
+Senior_Citizen,
+Churn,
+COUNT(*) AS Customer_Count
+FROM telco_churn_clean
+GROUP BY Senior_Citizen, Churn
+ORDER BY Senior_Citizen;
+
+-- TO KNOW CHURN BY PARTNER STATUS
+SELECT 
+PARTNER,
+Churn,
+COUNT(*) AS Customer_Count
+FROM telco_churn_clean
+GROUP BY Partner, Churn
+ORDER BY Partner;
+
+-- KNOW CHURN BY DEPENDENTS 
+SELECT 
+Dependents, 
+Churn,
+COUNT(*) AS Customer_Count 
+FROM telco_churn_clean
+GROUP BY Dependents, Churn;
+
+-- Customer account analysis 
+
+-- 1 churn by tenture group
+SELECT 
+Tenure_Group,
+Churn,
+COUNT(*) AS Customer_Count
+FROM Telco_churn_clean
+GROUP BY Tenure_Group, Churn;
+
+-- TO KNOW CHURN BY CONTRACT
+SELECT
+Contract,
+Churn,
+COUNT(*) AS Customer_Count
+FROM telco_churn_clean
+GROUP BY Contract, Churn;
+
+-- TO KNOW CHURN BY PAYMENT METHOD
+SELECT
+Payment_Method,
+Churn, 
+COUNT(*) AS Customer_Count
+FROM Telco_churn_clean
+GROUP BY Payment_Method, Churn;
+
+-- TO KNOW CHECK BY INTERNET SERVICE 
+SELECT
+Internet_Service,
+Churn,
+COUNT(*) AS Customer_Count
+from telco_churn_clean
+GROUP BY Internet_Service, Churn;
+
+-- TO KNOW CHURN BY ONLINE SECURITY
+SELECT 
+Online_Security,
+Churn,
+COUNT(*) AS Customer_Count
+from telco_churn_clean
+GROUP BY Online_Security,Churn;
+
+-- TO KNOW CHURN BY TECH SUPPORT 
+SELECT 
+Tech_Support,
+Churn,
+COUNT(*) AS Customer_Count
+FROM telco_churn_clean
+GROUP BY Tech_Support, Churn;
+
+TO KNOW CHURN BY PHONE SERVICE 
+SELECT 
+Phone_Service,
+Churn,
+COUNT(*) AS Customer_Count
+FROM Telco_churn_clean
+GROUP BY Phone_Service, Churn;
+
+-- TO KNOW CHURN BY STREAMING TV
+SELECT 
+Streaming_TV,
+Churn,
+COUNT(*) AS Customer_Count
+FROM telco_churn_clean
+GROUP BY Streaming_TV, Churn;
+
+-- TO KNOW CHRUN BY STREAMING MOVIES 
+SELECT 
+Streaming_Movies,
+Churn,
+COUNT(*) AS Customer_Count
+FROM telco_churn_clean
+GROUP BY Streaming_Movies, Churn;
+
+-- TO KNOW CHRUN BY MONTHLY CHARGE
+SELECT
+Churn,
+ROUND(AVG(Monthly_Charges),2) AS Average_Monthly_Charges
+FROM Telco_Churn_Clean
+GROUP BY Churn;
+
+-- TO EXPORT ALL CLEAN DATA FROM SQL
+SELECT *
+FROM telco_churn_clean;
+
+-- TO KNOW CHURN BY PAPERLIESS BILING
+SELECT
+Paper_less_billing,
+Churn,
+COUNT(*) AS Customer_Count
+FROM telco_churn_clean
+GROUP BY Paper_less_Billing, Churn;
+
+-- TO KNOW CHURN BY CONTRACT
+SELECT
+Contract,
+Churn,
+COUNT(*) AS Customer_Count
+FROM Telco_churn_clean
+GROUP BY Contract, Churn;
+
+-- to know churn by multiple lines 
+
+SELECT
+MultipeLines,
+Churn,
+COUNT(*) AS Customer_Count
+FROM telco_churn_clean
+GROUP BY MultipeLines, Churn;
+
+-- TO KNOW CHURN BY ONLINE BACKUP
+SELECT
+Online_Backup,
+Churn,
+COUNT(*) AS Customer_Count
+FROM telco_churn_clean
+GROUP BY Online_Backup, Churn;
+
+-- TO KNOW CHURN BY DEVICE PROTECTION
+SELECT
+Device_Protection,
+Churn,
+COUNT(*) AS Customer_Count
+FROM telco_churn_clean
+GROUP BY Device_Protection, Churn;
+
+SELECT *
+FROM telco_churn_clean;
+
+SELECT distinct
+Contract 
+from telco_churn_clean;
+
+-- CORRECT ERROR FROM COLUMN CONTRACT
+SET SQL_SAFE_UPDATES = 0;
+
+UPDATE telco_churn_clean
+SET Contract = 'Annually'
+where contract = 'Annally';
+
+SET SQL_SAFE_UPDATES =1;
+
+SELECT distinct
+Contract
+from telco_churn_clean
+limit 5;
+
+SELECT *
+FROM telco_churn_clean;
