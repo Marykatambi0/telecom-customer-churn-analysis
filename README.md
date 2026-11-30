@@ -112,19 +112,3 @@ The analysis focused on:
 The results obtained from the SQL analysis were exported for further analysis and visualisation in Microsoft Excel.
 
 PivotTables and PivotCharts were used to summarise the data and present findings across three major areas.
-
-### 7.1 Overall Customer Churn
-
-The analysis examined the proportion of customers who left the company compared with those who remained.
-
-**Key finding:** [Insert your verified churn count and churn percentage here.]
-
-### 7.2 Customer Demographics
-
-This section examines customer churn across demographic categories, including:
-
-- Gender
-- Senior citizen status
-- Partner status
-- Dependents
-
