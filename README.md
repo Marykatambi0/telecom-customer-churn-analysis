@@ -39,6 +39,8 @@ Data cleaning was carried out in MySQL to prepare the dataset for analysis. A ra
 ### 5.1 Database and Table Creation
 
 A database named `telco_churn` was created, followed by a raw table named `telco_churn_raw`. Appropriate data types were assigned to the columns.
+![Uploading image.png…]()
+
 
 The `Total_Charges` column was initially stored as `VARCHAR` because the dataset contained blank entries that needed to be investigated before converting it to a numerical data type.
 
