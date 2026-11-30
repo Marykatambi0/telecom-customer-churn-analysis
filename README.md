@@ -47,6 +47,8 @@ The `Total_Charges` column was initially stored as `VARCHAR` because the dataset
 ### 5.2 Checking for Missing Values and Blank Entries
 
 The columns were examined for NULL values and blank entries. During the investigation, 11 blank entries were identified in the `Total_Charges` column.
+<img width="1667" height="638" alt="image" src="https://github.com/user-attachments/assets/f8213845-2bdc-4225-9811-f71ea5682886" />
+
 
 ### 5.3 Handling Blank Values
 
