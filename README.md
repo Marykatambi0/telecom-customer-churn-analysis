@@ -24,7 +24,7 @@ The objectives of this project are to:
 The dataset used for this project is the [Telco Customer Churn Dataset](https://www.kaggle.com/datasets/blastchar/telco-customer-churn), obtained from Kaggle.
 
 The dataset contains 7,043 customer records and 21 columns. It includes customer demographics, account information, subscribed services, billing information and churn status.
-Tool Excel: https://docs.google.com/spreadsheets/d/1Y2ZIgnX2pr96VEXzPgwOMiz9Gas1XBDC/edit?usp=sharing&ouid=108877314683277904918&rtpof=true&sd=true
+Tool is Excel: https://docs.google.com/spreadsheets/d/1Y2ZIgnX2pr96VEXzPgwOMiz9Gas1XBDC/edit?usp=sharing&ouid=108877314683277904918&rtpof=true&sd=true
 
 ## 4. Tools Used
 
@@ -41,13 +41,13 @@ Data cleaning was carried out in MySQL to prepare the dataset for analysis. A ra
 A database named `telco_churn` was created, followed by a raw table named `telco_churn_raw`. Appropriate data types were assigned to the columns.
 
 
-
 The `Total_Charges` column was initially stored as `VARCHAR` because the dataset contained blank entries that needed to be investigated before converting it to a numerical data type.
 
 ### 5.2 Checking for Missing Values and Blank Entries
 
 The columns were examined for NULL values and blank entries. During the investigation, 11 blank entries were identified in the `Total_Charges` column.
 <img width="1667" height="638" alt="image" src="https://github.com/user-attachments/assets/f8213845-2bdc-4225-9811-f71ea5682886" />
+
 
 
 ### 5.3 Handling Blank Values
@@ -90,6 +90,8 @@ The original contract categories were standardised to make them easier to read a
 ### 5.8 Checking for Duplicate Records
 
 Duplicate records were checked using `Customer_ID`, since each customer should have a unique identifier. This check was performed to identify any repeated customer records.
+<img width="1526" height="552" alt="image" src="https://github.com/user-attachments/assets/b617f15c-a059-44bb-8f20-64baa8ca9661" />
+
 
 ### 5.9 Creating the Cleaned Dataset
 
