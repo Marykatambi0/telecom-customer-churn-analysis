@@ -1,8 +1,7 @@
 # telecom-customer-churn-analysis
 ## 1. Introduction
 
-![Uploading image.png…]()
-
+<img width="1774" height="887" alt="image" src="https://github.com/user-attachments/assets/6972cdd7-ca4c-48f5-8cb5-b37b2304313c" />
 
 Customer churn is a major challenge for telecommunications companies. When customers discontinue their subscriptions, businesses lose revenue and may incur additional costs trying to acquire new customers.
 
