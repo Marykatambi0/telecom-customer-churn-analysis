@@ -134,9 +134,22 @@ The analysis focused on:
 
 <img width="1592" height="410" alt="image" src="https://github.com/user-attachments/assets/c27e89d4-2ef3-437a-abd0-00dc0292abec" />
 
+7 Descriptive Statistics in Excel
+
+Descriptive statistics were generated in Excel for three numerical variables: Monthly_Charges, Total_Charges and Tenure.
+
+Initially, encountered an issue when trying to generate the statistics because of blank cells in the dataset. To address this, used Excel's Go To function (Ctrl + G) to locate the blank cells and replace them with zero.
+
+Also created a separate worksheet area to arrange the three numerical columns side by side before selecting them for analysis.
+
+Using Excel's Data Analysis ToolPak, generated the following descriptive statistics:
+<img width="627" height="395" alt="image" src="https://github.com/user-attachments/assets/1c66617e-009b-4d10-bd24-62252fa6eb4b" />
+
+<img width="947" height="802" alt="image" src="https://github.com/user-attachments/assets/5cbaa626-8c65-4631-a89e-f47db052200e" />
 
 
-## 7. Data Representation and Findings (Excel)
+
+## 7.1 Data Representation and Findings (Excel)
 
 The results obtained from the SQL analysis were exported for further analysis and visualisation in Microsoft Excel.
 
