@@ -149,11 +149,110 @@ Using Excel's Data Analysis ToolPak, generated the following descriptive statist
 
 <img width="481" height="222" alt="desc" src="https://github.com/user-attachments/assets/45311e6a-40ec-470f-b780-6931a21ff457" />
 
+## 8. Data Presentation and Visualisation (Microsoft Excel)
+
+After completing the data cleaning and SQL analysis, the dataset was exported to Microsoft Excel for further analysis and visualisation.
+
+PivotTables and PivotCharts were used to organise the data, compare customer categories and present the distribution of customers who stayed and those who churned. The presentations were grouped into the following areas.
+
+### 8.1 Customer Churn: Stayed vs Leave
+
+A PivotTable and horizontal bar chart were created to show the percentage distribution of customers who stayed with the company and those who discontinued their subscriptions.
+
+The presentation showed:
+- Stayed (No): 73.46%
+- Churned (Yes): 26.54%
+
+The chart was titled *Stay vs Leave* to provide a visual comparison of the two customer groups.
+<img width="1018" height="483" alt="image" src="https://github.com/user-attachments/assets/d79fb8a0-406d-403e-94c0-47c0a3190efb" />
+
+
+### 8.2 Tenure Distribution: Stayed vs Churned
+
+A PivotTable and bar chart were created to compare customer retention and churn across three tenure groups: Short, Intermediate and Long.
+
+The PivotTable displayed the number of customers who stayed and those who churned within each tenure category.
+
+<img width="971" height="471" alt="image" src="https://github.com/user-attachments/assets/43b8e097-90df-4361-b27d-b8ffc078afb7" />
+
+
+### 8.3 Gender and Tenure Distribution: Stayed vs Churned
+
+A PivotTable and chart were created to examine customer churn by gender and tenure group.
+
+The presentation compared male and female customers across the Short, Intermediate and Long tenure categories, showing the number of customers who stayed and those who churned in each group.
+<img width="1042" height="661" alt="image" src="https://github.com/user-attachments/assets/c8fba113-1d4f-47a7-a79a-421b282d8575" />
+
+### 8.4 Service Distribution Among Churned Customers
+
+PivotTables and charts were used to examine the services associated with customers who churned. The Churn filter was set to Yes to focus on the 1,869 customers who discontinued their subscriptions.
+
+The services presented included:
+
+<img width="1012" height="660" alt="image" src="https://github.com/user-attachments/assets/bd528e39-80dc-4535-a4d2-47e2da6fd29e" />
+
+<img width="1547" height="212" alt="image" src="https://github.com/user-attachments/assets/4a0ed231-82e3-4bbf-9dff-643200dcdec8" />
+
+
+The charts displayed the customer counts across the different service categories.
+
+### 8.5 Customer Account Information
+
+PivotTables and charts were created to present customer account characteristics across the dataset.
+
+The variables examined included:
+
+- Contract type
+- Payment method
+- Paperless billing
+- Tenure group
+
+<img width="1097" height="501" alt="image" src="https://github.com/user-attachments/assets/52a705c7-e596-44e0-8c09-39f78a8427d9" />
+
+The charts showed the distribution of customers across the different account categories.
+
+
+### 8.6 Customer Demographic Distribution
+
+PivotTables and charts were used to present the demographic distribution of the 7,043 customers.
+
+The categories examined included:
+
+- Gender
+- Partner status
+- Dependents
+- Senior citizen status
+
+<img width="916" height="411" alt="image" src="https://github.com/user-attachments/assets/6f8b0784-43b0-4466-9a02-6f4d0b45140a" />
+
+
+### 8.7 Demographic Distribution Among Churned Customers
+
+A separate set of PivotTables and charts was created using the Churn filter set to Yes.
+
+This presentation focused on the demographic characteristics of the 1,869 customers who churned, covering gender, partner status, senior citizen status and dependents.
+<img width="1441" height="673" alt="image" src="https://github.com/user-attachments/assets/361716a1-7726-4f23-bc28-07b9859403fc" />
+
+
+### 8.8 Service and Account Visualisations
+
+Additional PivotTables and charts were used to present service and account information, allowing the different customer categories to be viewed separately and compared through Excel visualisations.
+<img width="972" height="596" alt="image" src="https://github.com/user-attachments/assets/90e7fc43-248c-43ed-ac55-6b6eb67aaec5" />
+
+<img width="1073" height="623" alt="image" src="https://github.com/user-attachments/assets/b9a34c2d-3bbe-4fbf-b829-21931ce9abf8" />
 
 
 
-## 7.1 Data Representation and Findings (Excel)
+### 8.9 Excel Dashboard
 
-The results obtained from the SQL analysis were exported for further analysis and visualisation in Microsoft Excel.
+The individual charts were arranged into an Excel dashboard to provide a consolidated presentation of the analysis.
 
-PivotTables and PivotCharts were used to summarise the data and present findings across three major areas.
+The dashboard grouped the visualisations under three main areas:
+
+- **Account:** Contract type, payment method and tenure.
+- **Demographic:** Gender, partner status, senior citizen status and dependents.
+- **Service:** Phone service, internet service and other subscribed services.
+<img width="1362" height="693" alt="image" src="https://github.com/user-attachments/assets/b7371a17-51cd-4704-ab23-6ec98c4bef7c" />
+
+
+The dashboard provided a single view of the customer information and churn-related visualisations developed in Excel.
