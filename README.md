@@ -134,7 +134,7 @@ The analysis focused on:
 
 <img width="1592" height="410" alt="image" src="https://github.com/user-attachments/assets/c27e89d4-2ef3-437a-abd0-00dc0292abec" />
 
-7 Descriptive Statistics in Excel
+## 7 Descriptive Statistics in Excel
 
 Descriptive statistics were generated in Excel for three numerical variables: Monthly_Charges, Total_Charges and Tenure.
 
