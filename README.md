@@ -115,6 +115,8 @@ Duplicate records were checked using `Customer_ID`, since each customer should h
 A separate table named `telco_churn_clean` was created using the structure and records from the raw table. The cleaning and transformation operations were performed on this table, preserving the original raw dataset.
 
 The cleaned table was then used for the exploratory data analysis.
+<img width="885" height="193" alt="image" src="https://github.com/user-attachments/assets/3076c4dc-cc1e-4d0c-a4d3-a39a9d969f0f" />
+
 
 ## 6. Exploratory Data Analysis (MySQL)
 
