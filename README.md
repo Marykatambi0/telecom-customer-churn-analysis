@@ -317,6 +317,7 @@ The dashboard grouped the visualisations under three main areas:
 - **Account:** Contract type, payment method and tenure.
 - **Demographic:** Gender, partner status, senior citizen status and dependents.
 - **Service:** Phone service, internet service and other subscribed services.
-<img width="1362" height="693" alt="image" src="https://github.com/user-attachments/assets/b7371a17-51cd-4704-ab23-6ec98c4bef7c" />
+<img width="960" height="590" alt="image" src="https://github.com/user-attachments/assets/96e683f0-ab92-4e65-9adb-30f52216ce6a" />
+
 
 ### Thank you!
