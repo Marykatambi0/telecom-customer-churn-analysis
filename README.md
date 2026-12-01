@@ -241,11 +241,9 @@ Additional PivotTables and charts were used to present service and account infor
 
 <img width="1073" height="623" alt="image" src="https://github.com/user-attachments/assets/b9a34c2d-3bbe-4fbf-b829-21931ce9abf8" />
 
-You're right. Let's continue from where we stopped. The recommendations are for the **SQL analysis we completed**, with the Excel charts supporting the findings. I'll keep the numbering starting at 8.9.
-
 ### **8.9 Overall Customer Churn**
 
-The SQL analysis identified 1,869 customers who churned, representing 26.54% of the total 7,043 customers. The remaining 5,174 customers (73.46%) stayed with the company.
+The SQL analysis and Excel identified 1,869 customers who churned, representing 26.54% of the total 7,043 customers. The remaining 5,174 customers (73.46%) stayed with the company.
 
 **Recommendation:** The company should strengthen its customer retention strategy and regularly monitor customer behaviour to identify potential churn early.
 
@@ -261,7 +259,7 @@ The analysis showed that customers with shorter tenure were more likely to churn
 
 ### **8.11 Gender Distribution**
 
-The SQL results showed 939 female customers and 930 male customers among those who churned. The difference between the two groups was small.
+The SQL and Excel results showed 939 female customers and 930 male customers among those who churned. The difference between the two groups was small.
 
 **Recommendation:** Gender should not be treated as a major factor in retention decisions. The company should focus more on customer tenure, contract type and service experience.
 
@@ -303,8 +301,6 @@ Based on the SQL and Excel analysis , the company should:
 6. Investigate customer satisfaction with fibre optic services.
 7. Improve the accessibility and value of additional services, particularly technical support.
 
-These are the sections we can continue working with. One important distinction: the service findings above describe the number of churned customers in each category; they do not, by themselves, prove that those customers had a higher likelihood of churning.
-
 ### 8.17 Excel Dashboard
 
 The individual charts were arranged into an Excel dashboard to provide a consolidated presentation of the analysis.
@@ -316,5 +312,4 @@ The dashboard grouped the visualisations under three main areas:
 - **Service:** Phone service, internet service and other subscribed services.
 <img width="1362" height="693" alt="image" src="https://github.com/user-attachments/assets/b7371a17-51cd-4704-ab23-6ec98c4bef7c" />
 
-
-The dashboard provided a single view of the customer information and churn-related visualisations developed in Excel.
+### Thank you!
