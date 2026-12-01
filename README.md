@@ -25,7 +25,7 @@ The dataset used for this project is the [Telco Customer Churn Dataset](https://
 
 The dataset contains 7,043 customer records and 21 columns. It includes customer demographics, account information, subscribed services, billing information and churn status.
 
-Tool is Excel: https://docs.google.com/spreadsheets/d/1Y2ZIgnX2pr96VEXzPgwOMiz9Gas1XBDC/edit?usp=sharing&ouid=108877314683277904918&rtpof=true&sd=true
+Tool is Excel: https://1drv.ms/x/c/8745e89614340d8b/IQB5JhD4lb6KTKPmM0XhQck_Aa-bHWN_XO07hQZSkLH40p0?e=Swcw78
 
 ## 4. Tools Used
 
