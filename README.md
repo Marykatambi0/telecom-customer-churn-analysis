@@ -56,10 +56,14 @@ The columns were examined for NULL values and blank entries. During the investig
 Further investigation showed that the 11 blank entries were associated with customers whose tenure was zero months.
 
 The blank entries were converted to NULL values instead of deleting the customer records. This preserved the records while allowing the column to be converted to a numerical data type.
+<img width="1637" height="538" alt="image" src="https://github.com/user-attachments/assets/f9735e84-8f19-404c-9cde-b5bea4d6c067" />
+
 
 ### 5.4 Data Type Conversion
 
 After handling the blank entries, the `Total_Charges` column was converted from `VARCHAR` to `DECIMAL(10,2)` to support numerical analysis.
+<img width="1501" height="696" alt="image" src="https://github.com/user-attachments/assets/abb4178d-8214-4d30-b5f0-1a719e0e10a1" />
+
 
 ### 5.5 Standardising Senior Citizen Values
 
@@ -69,6 +73,8 @@ The `Senior_Citizen` column originally contained numerical values:
 - 1 represented Yes.
 
 These values were converted into categorical labels to make the results easier to interpret.
+<img width="847" height="372" alt="image" src="https://github.com/user-attachments/assets/65c9b8f8-febd-4ce5-8db0-c06dbe110295" />
+
 
 ### 5.6 Creating Tenure Groups
 
@@ -79,6 +85,11 @@ A new column named `Tenure_Group` was added to categorise customers according to
 - Long: 25 months and above
 
 This grouping made it easier to compare churn across different customer tenure categories.
+<img width="782" height="433" alt="image" src="https://github.com/user-attachments/assets/604a4f3f-a6c7-4938-9cb6-7a63b83609c2" />
+
+<img width="727" height="302" alt="image" src="https://github.com/user-attachments/assets/227836b1-2d2c-4621-98a3-b9af60166ffc" />
+
+
 
 ### 5.7 Standardising Contract Categories
 
@@ -87,12 +98,17 @@ The original contract categories were standardised to make them easier to read a
 - Month-to-month → Monthly
 - One year → Annually
 - Two year → Biennially
+<img width="912" height="203" alt="image" src="https://github.com/user-attachments/assets/4ee56849-9cf1-415a-97aa-5c371cc60587" />
+
+<img width="672" height="272" alt="image" src="https://github.com/user-attachments/assets/91dcae83-8174-448b-9ed2-2c4318b54611" />
+
 
 ### 5.8 Checking for Duplicate Records
 
 Duplicate records were checked using `Customer_ID`, since each customer should have a unique identifier. This check was performed to identify any repeated customer records.
 <img width="1526" height="552" alt="image" src="https://github.com/user-attachments/assets/b617f15c-a059-44bb-8f20-64baa8ca9661" />
 
+<img width="862" height="430" alt="image" src="https://github.com/user-attachments/assets/8a8d8f89-b986-4785-95b0-798bc1961bbb" />
 
 ### 5.9 Creating the Cleaned Dataset
 
