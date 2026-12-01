@@ -130,6 +130,12 @@ The analysis focused on:
 - Services used by customers, including phone service, internet service, online security, online backup, device protection, tech support and streaming services.
 - Average monthly charges for customers who churned and those who remained.
 
+<img width="1312" height="647" alt="image" src="https://github.com/user-attachments/assets/3550ebb6-4d42-4143-8046-72184a16ad99" />
+
+<img width="1592" height="410" alt="image" src="https://github.com/user-attachments/assets/c27e89d4-2ef3-437a-abd0-00dc0292abec" />
+
+
+
 ## 7. Data Representation and Findings (Excel)
 
 The results obtained from the SQL analysis were exported for further analysis and visualisation in Microsoft Excel.
