@@ -147,6 +147,9 @@ Using Excel's Data Analysis ToolPak, generated the following descriptive statist
 
 <img width="947" height="802" alt="image" src="https://github.com/user-attachments/assets/5cbaa626-8c65-4631-a89e-f47db052200e" />
 
+<img width="481" height="222" alt="desc" src="https://github.com/user-attachments/assets/45311e6a-40ec-470f-b780-6931a21ff457" />
+
+
 
 
 ## 7.1 Data Representation and Findings (Excel)
