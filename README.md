@@ -241,9 +241,71 @@ Additional PivotTables and charts were used to present service and account infor
 
 <img width="1073" height="623" alt="image" src="https://github.com/user-attachments/assets/b9a34c2d-3bbe-4fbf-b829-21931ce9abf8" />
 
+You're right. Let's continue from where we stopped. The recommendations are for the **SQL analysis we completed**, with the Excel charts supporting the findings. I'll keep the numbering starting at 8.9.
 
+### **8.9 Overall Customer Churn**
 
-### 8.9 Excel Dashboard
+The SQL analysis identified 1,869 customers who churned, representing 26.54% of the total 7,043 customers. The remaining 5,174 customers (73.46%) stayed with the company.
+
+**Recommendation:** The company should strengthen its customer retention strategy and regularly monitor customer behaviour to identify potential churn early.
+
+### **8.10 Customer Tenure**
+
+The analysis showed that customers with shorter tenure were more likely to churn than customers who had stayed with the company for longer.
+
+- Short tenure: 1,037 churned customers.
+- Intermediate tenure: 294 churned customers.
+- Long tenure: 538 churned customers.
+
+**Recommendation:** Focus retention efforts on new customers through effective onboarding, regular engagement and early identification of dissatisfaction.
+
+### **8.11 Gender Distribution**
+
+The SQL results showed 939 female customers and 930 male customers among those who churned. The difference between the two groups was small.
+
+**Recommendation:** Gender should not be treated as a major factor in retention decisions. The company should focus more on customer tenure, contract type and service experience.
+
+### **8.12 Customer Account Information**
+
+The analysis showed that month-to-month contract customers accounted for the highest number of churned customers (1,655), compared with annual contracts (166) and biennial contracts (48).
+
+Electronic check users also accounted for a notable number of churned customers.
+
+**Recommendation:** The company should encourage customers to consider longer-term contracts and investigate possible challenges associated with electronic check payments.
+
+### **8.13 Customer Demographics**
+
+The analysis showed higher churn among customers without partners and those without dependents. Senior citizens also recorded a higher churn rate than non-senior customers.
+
+**Recommendation:** The company should explore targeted engagement strategies that address the needs and service expectations of these customer groups.
+
+### **8.14 Internet and Phone Services**
+
+The analysis showed that fibre optic customers accounted for the largest number of churned customers among internet service categories. Most churned customers also had phone service.
+
+**Recommendation:** The company should investigate customer satisfaction with fibre optic services, particularly service reliability, pricing and overall value.
+
+### **8.15 Additional Services**
+
+The analysis highlighted the importance of additional services such as online security, online backup, device protection and technical support. Among churned customers, 1,446 did not have technical support, while 310 had the service.
+
+**Recommendation:** The company should review how additional services are packaged, communicated and offered to customers. It should also explore ways to improve access to technical support.
+
+### **8.16 Summary of Recommendations**
+
+Based on the SQL and Excel analysis , the company should:
+
+1. Strengthen customer retention and early churn identification.
+2. Improve onboarding and engagement for customers with shorter tenure.
+3. Encourage longer-term contract subscriptions.
+4. Review the payment experience for electronic check users.
+5. Develop targeted engagement strategies for customer groups with higher churn.
+6. Investigate customer satisfaction with fibre optic services.
+7. Improve the accessibility and value of additional services, particularly technical support.
+
+These are the sections we can continue working with. One important distinction: the service findings above describe the number of churned customers in each category; they do not, by themselves, prove that those customers had a higher likelihood of churning.
+
+### 8.17 Excel Dashboard
 
 The individual charts were arranged into an Excel dashboard to provide a consolidated presentation of the analysis.
 
