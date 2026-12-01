@@ -50,7 +50,6 @@ The columns were examined for NULL values and blank entries. During the investig
 <img width="1667" height="638" alt="image" src="https://github.com/user-attachments/assets/f8213845-2bdc-4225-9811-f71ea5682886" />
 
 
-
 ### 5.3 Handling Blank Values
 
 Further investigation showed that the 11 blank entries were associated with customers whose tenure was zero months.
@@ -88,7 +87,6 @@ This grouping made it easier to compare churn across different customer tenure c
 <img width="782" height="433" alt="image" src="https://github.com/user-attachments/assets/604a4f3f-a6c7-4938-9cb6-7a63b83609c2" />
 
 <img width="727" height="302" alt="image" src="https://github.com/user-attachments/assets/227836b1-2d2c-4621-98a3-b9af60166ffc" />
-
 
 
 ### 5.7 Standardising Contract Categories
@@ -188,6 +186,15 @@ The presentation compared male and female customers across the Short, Intermedia
 PivotTables and charts were used to examine the services associated with customers who churned. The Churn filter was set to Yes to focus on the 1,869 customers who discontinued their subscriptions.
 
 The services presented included:
+-Phone Service
+-Internet Service
+-Online Security
+-Online Backup
+-Device Protection
+-Tech Support
+-Streaming TV
+-Streaming Movies
+-Multiple Lines
 
 <img width="1012" height="660" alt="image" src="https://github.com/user-attachments/assets/bd528e39-80dc-4535-a4d2-47e2da6fd29e" />
 
